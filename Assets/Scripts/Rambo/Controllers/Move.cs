@@ -5,7 +5,7 @@ using UnityEngine;
 public class Move : MonoBehaviour
 {
     // sang trai = -1, sang phai = 1
-    private float tocDo = 5;
+    public float tocDo = 5;
     private float trai_phai;
     public SpriteRenderer mySpriteRenderer;
     private Animator anim;
